@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Simples</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            font-family: Arial, sans-serif;
+        }
+
+        .calculadora {
+            background: #1e1e2f;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            width: 260px;
+        }
+
+        #display {
+            width: 100%;
+            height: 50px;
+            margin-bottom: 15px;
+            font-size: 22px;
+            text-align: right;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #111;
+            color: #fff;
+        }
+
+        .botoes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            height: 50px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background: #2a2a40;
+            color: #fff;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #3b3b5a;
+        }
+
+        .igual {
+            background: #ff7a18;
+        }
+
+        .igual:hover {
+            background: #ff9f43;
+        }
+
+        .limpar {
+            grid-column: span 4;
+            background: #ff4757;
+        }
+
+        .limpar:hover {
+            background: #ff6b81;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <div class="calculadora">
+        <input type="text" id="display" disabled>
+
+        <div class="botoes">
+            <button onclick="add('7')">7</button>
+            <button onclick="add('8')">8</button>
+            <button onclick="add('9')">9</button>
+            <button onclick="add('/')">÷</button>
+
+            <button onclick="add('4')">4</button>
+            <button onclick="add('5')">5</button>
+            <button onclick="add('6')">6</button>
+            <button onclick="add('*')">×</button>
+
+            <button onclick="add('1')">1</button>
+            <button onclick="add('2')">2</button>
+            <button onclick="add('3')">3</button>
+            <button onclick="add('-')">−</button>
+
+            <button onclick="add('0')">0</button>
+            <button onclick="add('.')">.</button>
+            <button class="igual" onclick="calc()">=</button>
+            <button onclick="add('+')">+</button>
+
+            <button class="limpar" onclick="clearDisplay()">C</button>
+        </div>
+    </div>
+
+    <script>
+        const display = document.getElementById("display");
+
+        function add(value) {
+            display.value += value;
+        }
+
+        function calc() {
+            display.value = eval(display.value);
+        }
+
+        function clearDisplay() {
+            display.value = "";
+        }
+
+
+    </script>
+
+</body>
+
+</html>
