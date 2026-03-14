@@ -4,6 +4,14 @@ Uma aplicação de calculadora simples desenvolvida para realizar operações ma
 Este projeto foi criado com o objetivo de praticar conceitos fundamentais de desenvolvimento web utilizando HTML, CSS e JavaScript.
 
 ---
+📸 Demonstração
+
+🌐 Acesse o Projeto<br>
+https://cassymari.github.io/calculadora/
+
+![Preview do Projeto](./assets/img-calculadora.jpeg)
+
+---
 
 🚀 Funcionalidades
 
